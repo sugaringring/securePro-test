@@ -87,7 +87,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <?php if (!empty($reflected_input)): ?>
         <h2>1. Reflected XSS Display (DANGER!)</h2>
         <div class="output-box reflected-danger">
-            Your raw input was: <?php echo $reflected_input; ?> 
+            Your raw input was: <?php echo htmlentities($reflected_input); ?> 
             <p><strong>Result:</strong> If script was submitted, it executes here (Reflected XSS). This happens instantly.</p>
         </div>
     <?php endif; ?>

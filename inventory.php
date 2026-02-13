@@ -93,7 +93,7 @@ try {
                             <td><?php echo htmlspecialchars($item['item_name']); ?></td>
                             <td><?php echo htmlspecialchars($item['category']); ?></td>
                             <td><?php echo htmlspecialchars($item['store_name']); ?></td>
-                            <td>$<?php echo number_format($item['price'], 2); ?></td>
+                            <td>$<?php echo htmlentities(number_format($item['price'], 2)); ?></td>
                             <td><?php echo htmlspecialchars($item['quantity']); ?></td>
                         </tr>
                     <?php endforeach; ?>

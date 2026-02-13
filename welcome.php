@@ -136,7 +136,7 @@ $my_items = $stmt_inv->fetchAll();
                 <button type="submit" class="search-btn">Search</button>
             </form>
             <?php if (!empty($search)): ?>
-                <p>Results for: <b><?php echo $search; ?></b></p> <!-- Still Vulnerable XSS -->
+                <p>Results for: <b><?php echo htmlentities($search); ?></b></p> <!-- Still Vulnerable XSS -->
             <?php endif; ?>
         </div>
 
